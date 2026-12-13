@@ -1,0 +1,274 @@
+{
+  "Accountant": {
+    "title": "accountant",
+    "pay": 68664,
+    "unit": "year",
+    "n": "16.7k",
+    "months": "36",
+    "date": "November 16, 2026"
+  },
+  "Administrative Assistant": {
+    "title": "administrative assistant",
+    "pay": 44054,
+    "unit": "hour",
+    "n": "92.3k",
+    "months": "36",
+    "date": "November 30, 2026"
+  },
+  "Business Analyst": {
+    "title": "business analyst",
+    "pay": 93869,
+    "unit": "year",
+    "n": "6.5k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Business Development": {
+    "title": "business development executive",
+    "pay": 81737,
+    "unit": "year",
+    "n": "4.8k",
+    "months": "36",
+    "date": "November 23, 2026"
+  },
+  "Civil Engineer": {
+    "title": "civil engineer",
+    "pay": 98274,
+    "unit": "year",
+    "n": "10.4k",
+    "months": "36",
+    "date": "November 30, 2026"
+  },
+  "Content Writer": {
+    "title": "content writer",
+    "pay": 50170,
+    "unit": "hour",
+    "n": "4.9k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Customer Support": {
+    "title": "customer service representative",
+    "pay": 39790,
+    "unit": "hour",
+    "n": "171.1k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Data Analyst": {
+    "title": "data analyst",
+    "pay": 87697,
+    "unit": "year",
+    "n": "6.1k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Data Engineer": {
+    "title": "data engineer",
+    "pay": 136664,
+    "unit": "year",
+    "n": "11k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Data Entry Operator": {
+    "title": "data entry clerk",
+    "pay": 40706,
+    "unit": "hour",
+    "n": "13.1k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Data Scientist": {
+    "title": "data scientist",
+    "pay": 131378,
+    "unit": "year",
+    "n": "7.4k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Digital Marketing": {
+    "title": "digital marketer",
+    "pay": 67133,
+    "unit": "year",
+    "n": "2.4k",
+    "months": "36",
+    "date": "November 29, 2026"
+  },
+  "Electrical Engineer": {
+    "title": "electrical engineer",
+    "pay": 112413,
+    "unit": "year",
+    "n": "18.5k",
+    "months": "36",
+    "date": "November 30, 2026"
+  },
+  "Financial Analyst": {
+    "title": "financial analyst",
+    "pay": 89867,
+    "unit": "year",
+    "n": "10k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Graphic Designer": {
+    "title": "graphic designer",
+    "pay": 49546,
+    "unit": "hour",
+    "n": "5.8k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "HR Coordinator": {
+    "title": "human resources coordinator",
+    "pay": 51750,
+    "unit": "hour",
+    "n": "8.9k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "IT Support": {
+    "title": "it support",
+    "pay": 56118,
+    "unit": "hour",
+    "n": "7k",
+    "months": "36",
+    "date": "November 30, 2026"
+  },
+  "Logistics Coordinator": {
+    "title": "logistics coordinator",
+    "pay": 55999,
+    "unit": "year",
+    "n": "2.5k",
+    "months": "36",
+    "date": "December 6, 2026"
+  },
+  "Marketing Coordinator": {
+    "title": "marketing coordinator",
+    "pay": 58267,
+    "unit": "year",
+    "n": "4.8k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Mechanical Engineer": {
+    "title": "mechanical engineer",
+    "pay": 107585,
+    "unit": "year",
+    "n": "15.7k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Network Engineer": {
+    "title": "network engineer",
+    "pay": 118945,
+    "unit": "year",
+    "n": "6.9k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Operations Analyst": {
+    "title": "operations analyst",
+    "pay": 84548,
+    "unit": "year",
+    "n": "2.6k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Pharmacy Technician": {
+    "title": "pharmacy technician",
+    "pay": 44658,
+    "unit": "hour",
+    "n": "38.2k",
+    "months": "36",
+    "date": "November 16, 2026"
+  },
+  "Project Coordinator": {
+    "title": "project coordinator",
+    "pay": 63634,
+    "unit": "year",
+    "n": "6.5k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "QA Engineer": {
+    "title": "quality assurance engineer",
+    "pay": 102516,
+    "unit": "year",
+    "n": "2k",
+    "months": "36",
+    "date": "November 23, 2026"
+  },
+  "Quality Engineer": {
+    "title": "quality engineer",
+    "pay": 90337,
+    "unit": "year",
+    "n": "8.2k",
+    "months": "36",
+    "date": "November 8, 2026"
+  },
+  "Recruiter": {
+    "title": "recruiter",
+    "pay": 74593,
+    "unit": "year",
+    "n": "19.7k",
+    "months": "36",
+    "date": "November 30, 2026"
+  },
+  "Registered Nurse": {
+    "title": "registered nurse",
+    "pay": 95430,
+    "unit": "hour",
+    "n": "261.3k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Research Assistant": {
+    "title": "research assistant",
+    "pay": 43826,
+    "unit": "hour",
+    "n": "2.7k",
+    "months": "36",
+    "date": "November 23, 2026"
+  },
+  "Sales Representative": {
+    "title": "sales representative",
+    "pay": 84204,
+    "unit": "year",
+    "n": "151.2k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Security Analyst": {
+    "title": "security analyst",
+    "pay": 98411,
+    "unit": "year",
+    "n": "1.2k",
+    "months": "36",
+    "date": "November 23, 2026"
+  },
+  "Software Developer": {
+    "title": "software engineer",
+    "pay": 137582,
+    "unit": "year",
+    "n": "37.9k",
+    "months": "36",
+    "date": "December 7, 2026"
+  },
+  "Teacher": {
+    "title": "teacher",
+    "pay": 52853,
+    "unit": "hour",
+    "n": "34.4k",
+    "months": "36",
+    "date": "November 23, 2026"
+  },
+  "Web Developer": {
+    "title": "web developer",
+    "pay": 88489,
+    "unit": "year",
+    "n": "1.5k",
+    "months": "36",
+    "date": "November 29, 2026"
+  }
+}

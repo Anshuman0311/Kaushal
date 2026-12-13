@@ -1,0 +1,11 @@
+{
+  "skill": 45,
+  "semantic": 30,
+  "evidence": 15,
+  "entry": 10,
+  "min_cohort": 30,
+  "min_salary": 10,
+  "threshold": 60,
+  "common_discount": 0.35,
+  "family_boost": 0.5
+}

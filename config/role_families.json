@@ -1,0 +1,49 @@
+{
+  "INFORMATION-TECHNOLOGY": [
+    "Data Analyst",
+    "Data Engineer",
+    "Data Scientist",
+    "IT Support",
+    "Network Engineer",
+    "QA Engineer",
+    "Security Analyst",
+    "Software Developer",
+    "Web Developer"
+  ],
+  "ACCOUNTANT": [
+    "Accountant"
+  ],
+  "BUSINESS-DEVELOPMENT": [
+    "Business Development"
+  ],
+  "ENGINEERING": [
+    "Civil Engineer",
+    "Electrical Engineer",
+    "Mechanical Engineer",
+    "Quality Engineer"
+  ],
+  "DIGITAL-MEDIA": [
+    "Digital Marketing",
+    "Content Writer"
+  ],
+  "FINANCE": [
+    "Financial Analyst"
+  ],
+  "DESIGNER": [
+    "Graphic Designer"
+  ],
+  "HR": [
+    "HR Coordinator",
+    "Recruiter"
+  ],
+  "HEALTHCARE": [
+    "Pharmacy Technician",
+    "Registered Nurse"
+  ],
+  "SALES": [
+    "Sales Representative"
+  ],
+  "TEACHER": [
+    "Teacher"
+  ]
+}

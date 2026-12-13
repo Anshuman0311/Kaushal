@@ -1,0 +1,2894 @@
+[
+  {
+    "title": "Accountant",
+    "n": 143,
+    "weights": {
+      "Accounting": 147.4,
+      "Excel": 70.3,
+      "Auditing": 54,
+      "Communication": 25.76,
+      "Human resources": 23.5,
+      "Sales": 22.7,
+      "Payroll": 21.0,
+      "Reporting": 20.475,
+      "Recruiting": 18.5,
+      "Manufacturing": 18.4
+    },
+    "counts": {
+      "Accounting": 129,
+      "Excel": 64,
+      "Auditing": 54,
+      "Communication": 66,
+      "Human resources": 22,
+      "Sales": 22,
+      "Payroll": 20,
+      "Reporting": 54,
+      "Recruiting": 17,
+      "Manufacturing": 18
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-23",
+          "2024-04-19"
+        ],
+        "n": 110,
+        "employers": [
+          [
+            "Creative Financial Staffing (CFS)",
+            9
+          ],
+          [
+            "Vaco",
+            7
+          ],
+          [
+            "Ledgent",
+            2
+          ],
+          [
+            "H&H",
+            2
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 35,
+            "quartiles": [
+              55037.0,
+              62172.78,
+              70000.0
+            ]
+          }
+        ],
+        "missing": 66
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-25",
+          "2017-01-09"
+        ],
+        "n": 33,
+        "employers": [
+          [
+            "White Horse Manpower Consultancy Private Limited hiring for MNC Bpo/kpo",
+            1
+          ],
+          [
+            "executive-teams.com",
+            1
+          ],
+          [
+            "B.C Shetty & Co.",
+            1
+          ],
+          [
+            "Dhii Health Tech Pvt Ltd",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 33
+      }
+    ]
+  },
+  {
+    "title": "Administrative Assistant",
+    "n": 160,
+    "weights": {
+      "Excel": 69.7,
+      "Customer service": 57.4,
+      "Communication": 36.855,
+      "Data entry": 34.0,
+      "Microsoft Office": 31.5,
+      "Human resources": 25.5,
+      "Accounting": 22.2,
+      "Recruiting": 20,
+      "Training": 18.655,
+      "Sales": 16.5
+    },
+    "counts": {
+      "Excel": 64,
+      "Customer service": 54,
+      "Communication": 96,
+      "Data entry": 32,
+      "Microsoft Office": 80,
+      "Human resources": 24,
+      "Accounting": 21,
+      "Recruiting": 20,
+      "Training": 49,
+      "Sales": 16
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-23",
+          "2024-04-19"
+        ],
+        "n": 159,
+        "employers": [
+          [
+            "TEKsystems",
+            4
+          ],
+          [
+            "Vaco",
+            4
+          ],
+          [
+            "Beth Israel Lahey Health",
+            3
+          ],
+          [
+            "Ultimate Staffing",
+            2
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 15,
+            "quartiles": [
+              47811.75,
+              51524.5,
+              61250.0
+            ]
+          },
+          {
+            "currency": "USD",
+            "unit": "hour",
+            "n": 31,
+            "quartiles": [
+              19.0,
+              22.0,
+              25.05
+            ]
+          }
+        ],
+        "missing": 113
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2016-12-22",
+          "2016-12-22"
+        ],
+        "n": 1,
+        "employers": [
+          [
+            "Chadha & Chadha",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 1
+      }
+    ]
+  },
+  {
+    "title": "Business Analyst",
+    "n": 17,
+    "weights": {
+      "Testing": 7.5,
+      "Marketing": 4.5,
+      "Communication": 3.675,
+      "Python": 3.5,
+      "Project management": 3.2,
+      "Excel": 3,
+      "Recruiting": 3,
+      "SQL": 3,
+      "Documentation": 2.8,
+      "Agile": 2.5
+    },
+    "counts": {
+      "Testing": 6,
+      "Marketing": 4,
+      "Communication": 10,
+      "Python": 3,
+      "Project management": 3,
+      "Excel": 3,
+      "Recruiting": 3,
+      "SQL": 3,
+      "Documentation": 7,
+      "Agile": 2
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-06",
+          "2024-04-19"
+        ],
+        "n": 13,
+        "employers": [
+          [
+            "Acro Service Corp",
+            2
+          ],
+          [
+            "ATC",
+            1
+          ],
+          [
+            "Inversion",
+            1
+          ],
+          [
+            "Tesla",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 8
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2016-01-29",
+          "2016-12-21"
+        ],
+        "n": 4,
+        "employers": [
+          [
+            "Ocimum Biosolutions Ltd",
+            1
+          ],
+          [
+            "LongRiver Infotech",
+            1
+          ],
+          [
+            "Avenues India Pvt Ltd",
+            1
+          ],
+          [
+            "Raam Group",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 4
+      }
+    ]
+  },
+  {
+    "title": "Business Development",
+    "n": 75,
+    "weights": {
+      "Sales": 76.0,
+      "Business development": 68.0,
+      "Marketing": 46.0,
+      "Salesforce": 27.2,
+      "CRM": 24.5,
+      "Communication": 17.92,
+      "Customer service": 14.5,
+      "Social media": 13,
+      "Lead generation": 12.5,
+      "Networking": 12
+    },
+    "counts": {
+      "Sales": 72,
+      "Business development": 65,
+      "Marketing": 44,
+      "Salesforce": 26,
+      "CRM": 23,
+      "Communication": 47,
+      "Customer service": 14,
+      "Social media": 13,
+      "Lead generation": 12,
+      "Networking": 12
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-17",
+          "2024-04-19"
+        ],
+        "n": 45,
+        "employers": [
+          [
+            "HeartFlow, Inc",
+            2
+          ],
+          [
+            "SAPinsider",
+            1
+          ],
+          [
+            "Pacific Advisors",
+            1
+          ],
+          [
+            "PRECISIONheor",
+            1
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 12,
+            "quartiles": [
+              49625.0,
+              57500.0,
+              69375.0
+            ]
+          }
+        ],
+        "missing": 33
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2016-12-23"
+        ],
+        "n": 30,
+        "employers": [
+          [
+            "Itech Solutions",
+            2
+          ],
+          [
+            "Talocity",
+            2
+          ],
+          [
+            "Webfries",
+            2
+          ],
+          [
+            "Intercad Systems",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 30
+      }
+    ]
+  },
+  {
+    "title": "Civil Engineer",
+    "n": 37,
+    "weights": {
+      "Engineering": 44.0,
+      "Construction": 34.0,
+      "Project management": 17,
+      "AutoCAD": 14.7,
+      "Design": 9.975,
+      "Manufacturing": 7,
+      "Communication": 5.845,
+      "Quality control": 5.5,
+      "Recruiting": 3,
+      "Excel": 3
+    },
+    "counts": {
+      "Engineering": 37,
+      "Construction": 33,
+      "Project management": 17,
+      "AutoCAD": 14,
+      "Design": 28,
+      "Manufacturing": 7,
+      "Communication": 15,
+      "Quality control": 5,
+      "Recruiting": 3,
+      "Excel": 3
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-18",
+          "2024-04-19"
+        ],
+        "n": 23,
+        "employers": [
+          [
+            "Actalent",
+            3
+          ],
+          [
+            "AECOM",
+            2
+          ],
+          [
+            "Ledgent Technology",
+            2
+          ],
+          [
+            "H&H",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 19
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-30",
+          "2016-12-24"
+        ],
+        "n": 14,
+        "employers": [
+          [
+            "Expert Consultant",
+            3
+          ],
+          [
+            "Axis Jobs",
+            2
+          ],
+          [
+            "Vermas consultant services",
+            2
+          ],
+          [
+            "KS data enterprises",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 14
+      }
+    ]
+  },
+  {
+    "title": "Content Writer",
+    "n": 25,
+    "weights": {
+      "Editing": 19,
+      "Marketing": 14.2,
+      "Content writing": 12,
+      "Writing": 6.72,
+      "Communication": 6.37,
+      "SEO": 5,
+      "Research": 4.27,
+      "Social media": 3.5,
+      "Excel": 3.2,
+      "Copywriting": 3
+    },
+    "counts": {
+      "Editing": 19,
+      "Marketing": 13,
+      "Content writing": 12,
+      "Writing": 18,
+      "Communication": 16,
+      "SEO": 5,
+      "Research": 11,
+      "Social media": 3,
+      "Excel": 3,
+      "Copywriting": 3
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-11",
+          "2024-04-19"
+        ],
+        "n": 6,
+        "employers": [
+          [
+            "Therabody",
+            1
+          ],
+          [
+            "24 Seven Talent",
+            1
+          ],
+          [
+            "Cox Communications",
+            1
+          ],
+          [
+            "Aditi Consulting",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 6
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2016-10-12"
+        ],
+        "n": 19,
+        "employers": [
+          [
+            "Opus Pro Soft hiring for Siliconindia, CIO Review",
+            1
+          ],
+          [
+            "Sedum Soft Pvt Ltd hiring for E-commerce Company",
+            1
+          ],
+          [
+            "SPI TECHNOLOGIES",
+            1
+          ],
+          [
+            "HI Destination Management Pvt Ltd.",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 19
+      }
+    ]
+  },
+  {
+    "title": "Customer Support",
+    "n": 151,
+    "weights": {
+      "Customer service": 154.0,
+      "Communication": 40.39,
+      "Human resources": 36.1,
+      "Sales": 34.4,
+      "Technical support": 28.5,
+      "Recruiting": 27.5,
+      "Training": 23.24,
+      "Excel": 22.7,
+      "Banking": 22.2,
+      "Networking": 13
+    },
+    "counts": {
+      "Customer service": 143,
+      "Communication": 102,
+      "Human resources": 35,
+      "Sales": 33,
+      "Technical support": 28,
+      "Recruiting": 27,
+      "Training": 63,
+      "Excel": 20,
+      "Banking": 22,
+      "Networking": 13
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-17",
+          "2024-04-19"
+        ],
+        "n": 98,
+        "employers": [
+          [
+            "Millennium Recruiting, Inc.",
+            6
+          ],
+          [
+            "Talentify.io",
+            3
+          ],
+          [
+            "Russell Tobin",
+            2
+          ],
+          [
+            "Pratt & Whitney",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 82
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2017-01-03"
+        ],
+        "n": 53,
+        "employers": [
+          [
+            "Think Visions BPO",
+            3
+          ],
+          [
+            "Unique support and services hiring for A Retail Industry",
+            1
+          ],
+          [
+            "31West Global Services",
+            1
+          ],
+          [
+            "AXA Business Services Pvt Ltd",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 53
+      }
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "n": 58,
+    "weights": {
+      "Data analysis": 30.7,
+      "Excel": 26.2,
+      "SQL": 16.5,
+      "Engineering": 15.5,
+      "Testing": 13.0,
+      "Agile": 13.0,
+      "Recruiting": 13.0,
+      "Python": 12.0,
+      "Statistics": 11.9,
+      "Power BI": 10.5
+    },
+    "counts": {
+      "Data analysis": 28,
+      "Excel": 25,
+      "SQL": 15,
+      "Engineering": 15,
+      "Testing": 12,
+      "Agile": 10,
+      "Recruiting": 11,
+      "Python": 11,
+      "Statistics": 11,
+      "Power BI": 10
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-06",
+          "2024-04-20"
+        ],
+        "n": 56,
+        "employers": [
+          [
+            "ATC",
+            6
+          ],
+          [
+            "Lightcast",
+            3
+          ],
+          [
+            "Talentify.io",
+            2
+          ],
+          [
+            "TELUS International AI Data Solutions",
+            2
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 10,
+            "quartiles": [
+              81112.5,
+              90650.0,
+              94000.0
+            ]
+          }
+        ],
+        "missing": 42
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-24",
+          "2016-05-11"
+        ],
+        "n": 2,
+        "employers": [
+          [
+            "Quest Consulting Services hiring for A Leading IT Company",
+            1
+          ],
+          [
+            "IMSI India Pvt Ltd",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 2
+      }
+    ]
+  },
+  {
+    "title": "Data Engineer",
+    "n": 29,
+    "weights": {
+      "Python": 21.0,
+      "SQL": 20.5,
+      "ETL": 19.0,
+      "Engineering": 17.0,
+      "AWS": 12.9,
+      "Testing": 9.5,
+      "Agile": 9,
+      "Spark": 8.5,
+      "Azure": 8.2,
+      "Design": 7.7
+    },
+    "counts": {
+      "Python": 19,
+      "SQL": 20,
+      "ETL": 17,
+      "Engineering": 16,
+      "AWS": 12,
+      "Testing": 8,
+      "Agile": 9,
+      "Spark": 8,
+      "Azure": 8,
+      "Design": 19
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-06",
+          "2024-04-19"
+        ],
+        "n": 29,
+        "employers": [
+          [
+            "Tata Consultancy Services",
+            3
+          ],
+          [
+            "Open Systems Technologies",
+            2
+          ],
+          [
+            "TEKsystems",
+            2
+          ],
+          [
+            "Navy Federal Credit Union",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 20
+      }
+    ]
+  },
+  {
+    "title": "Data Entry Operator",
+    "n": 26,
+    "weights": {
+      "Data entry": 25.0,
+      "Customer service": 7,
+      "Excel": 5,
+      "Recruiting": 5,
+      "Microsoft Office": 3.15,
+      "Human resources": 3,
+      "Communication": 2.94,
+      "Banking": 2.5,
+      "Training": 1.925,
+      "Documentation": 1.4
+    },
+    "counts": {
+      "Data entry": 23,
+      "Customer service": 7,
+      "Excel": 5,
+      "Recruiting": 5,
+      "Microsoft Office": 8,
+      "Human resources": 3,
+      "Communication": 8,
+      "Banking": 2,
+      "Training": 5,
+      "Documentation": 4
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 15,
+        "employers": [
+          [
+            "TEKsystems",
+            2
+          ],
+          [
+            "nTech Workforce",
+            2
+          ],
+          [
+            "Scion Staffing",
+            1
+          ],
+          [
+            "ektello",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 12
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-23",
+          "2017-01-11"
+        ],
+        "n": 11,
+        "employers": [
+          [
+            "MM Media Pvt Ltd",
+            1
+          ],
+          [
+            "3i Infotech Limited",
+            1
+          ],
+          [
+            "HERITAGE FOODS LIMITED",
+            1
+          ],
+          [
+            "Netaxis IT Solutions (p) Ltd",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 11
+      }
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "n": 31,
+    "weights": {
+      "Python": 26.9,
+      "Machine learning": 26.0,
+      "Statistics": 24.0,
+      "Data analysis": 21.0,
+      "Mathematics": 20.0,
+      "Engineering": 19.5,
+      "SQL": 12,
+      "Tableau": 10.5,
+      "Java": 9.5,
+      "C++": 9
+    },
+    "counts": {
+      "Python": 26,
+      "Machine learning": 23,
+      "Statistics": 22,
+      "Data analysis": 20,
+      "Mathematics": 19,
+      "Engineering": 19,
+      "SQL": 12,
+      "Tableau": 9,
+      "Java": 7,
+      "C++": 9
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-12",
+          "2024-04-19"
+        ],
+        "n": 31,
+        "employers": [
+          [
+            "SynergisticIT",
+            5
+          ],
+          [
+            "U.S. Department of Labor",
+            2
+          ],
+          [
+            "Armstrong World Industries",
+            1
+          ],
+          [
+            "TEKsystems",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 20
+      }
+    ]
+  },
+  {
+    "title": "Digital Marketing",
+    "n": 31,
+    "weights": {
+      "Marketing": 33.0,
+      "Social media": 15,
+      "SEO": 14.0,
+      "Sales": 10,
+      "Advertising": 9.5,
+      "Testing": 9,
+      "Business development": 8,
+      "Communication": 5.04,
+      "Google Analytics": 5,
+      "Lead generation": 5
+    },
+    "counts": {
+      "Marketing": 31,
+      "Social media": 15,
+      "SEO": 13,
+      "Sales": 10,
+      "Advertising": 9,
+      "Testing": 9,
+      "Business development": 8,
+      "Communication": 14,
+      "Google Analytics": 5,
+      "Lead generation": 5
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 26,
+        "employers": [
+          [
+            "RevLocal",
+            5
+          ],
+          [
+            "TEKsystems",
+            3
+          ],
+          [
+            "Xsolla",
+            1
+          ],
+          [
+            "Tri Pointe Homes",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 25
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2017-01-04"
+        ],
+        "n": 5,
+        "employers": [
+          [
+            "BASE Educational Services Pvt Ltd",
+            1
+          ],
+          [
+            "Surya Web Solutions",
+            1
+          ],
+          [
+            "Gajdeva Technologies Pvt. Ltd",
+            1
+          ],
+          [
+            "Martand Technologies",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 5
+      }
+    ]
+  },
+  {
+    "title": "Electrical Engineer",
+    "n": 57,
+    "weights": {
+      "Engineering": 64.5,
+      "Construction": 34.0,
+      "Manufacturing": 22.5,
+      "Design": 18.62,
+      "AutoCAD": 16.7,
+      "Testing": 16.5,
+      "Project management": 14.5,
+      "Communication": 9.87,
+      "Excel": 9.5,
+      "Training": 7.77
+    },
+    "counts": {
+      "Engineering": 55,
+      "Construction": 31,
+      "Manufacturing": 21,
+      "Design": 46,
+      "AutoCAD": 16,
+      "Testing": 16,
+      "Project management": 14,
+      "Communication": 26,
+      "Excel": 9,
+      "Training": 21
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 43,
+        "employers": [
+          [
+            "Sargent & Lundy",
+            4
+          ],
+          [
+            "SAIC",
+            2
+          ],
+          [
+            "Omaha Public Power District",
+            2
+          ],
+          [
+            "CHA Consulting, Inc.",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 34
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-21",
+          "2016-05-20"
+        ],
+        "n": 14,
+        "employers": [
+          [
+            "Axis Jobs",
+            3
+          ],
+          [
+            "Space IT Solutions hiring for US Based MNC",
+            3
+          ],
+          [
+            "Sandeep Enterprises",
+            2
+          ],
+          [
+            "Phillips HVC consulting Pvt Ltd",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 14
+      }
+    ]
+  },
+  {
+    "title": "Financial Analyst",
+    "n": 52,
+    "weights": {
+      "Accounting": 46.3,
+      "Excel": 24.7,
+      "Financial analysis": 18.5,
+      "Auditing": 13,
+      "Reporting": 12.845,
+      "Forecasting": 12.2,
+      "Budgeting": 12,
+      "Customer service": 8.5,
+      "Testing": 8.5,
+      "Communication": 8.19
+    },
+    "counts": {
+      "Accounting": 40,
+      "Excel": 23,
+      "Financial analysis": 17,
+      "Auditing": 13,
+      "Reporting": 34,
+      "Forecasting": 12,
+      "Budgeting": 12,
+      "Customer service": 8,
+      "Testing": 8,
+      "Communication": 22
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 46,
+        "employers": [
+          [
+            "Creative Financial Staffing (CFS)",
+            3
+          ],
+          [
+            "Vaco",
+            2
+          ],
+          [
+            "Georgia Institute of Technology",
+            2
+          ],
+          [
+            "Fuse3 Solutions",
+            2
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 10,
+            "quartiles": [
+              69750.0,
+              77573.93,
+              91875.0
+            ]
+          }
+        ],
+        "missing": 33
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-12-01",
+          "2016-10-10"
+        ],
+        "n": 6,
+        "employers": [
+          [
+            "Accys Management Services Private Limited",
+            1
+          ],
+          [
+            "Ajax Management Consultants (P) Ltd hiring for Leading Mnc's Companies",
+            1
+          ],
+          [
+            "Transparent Value Pvt. Ltd.",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 6
+      }
+    ]
+  },
+  {
+    "title": "Graphic Designer",
+    "n": 17,
+    "weights": {
+      "Photoshop": 14.5,
+      "Illustrator": 11.0,
+      "Marketing": 8,
+      "Graphic design": 7.5,
+      "Social media": 7,
+      "Design": 5.95,
+      "Advertising": 5,
+      "Branding": 5.0,
+      "Human resources": 4,
+      "Networking": 4
+    },
+    "counts": {
+      "Photoshop": 13,
+      "Illustrator": 9,
+      "Marketing": 8,
+      "Graphic design": 6,
+      "Social media": 7,
+      "Design": 16,
+      "Advertising": 5,
+      "Branding": 4,
+      "Human resources": 4,
+      "Networking": 4
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-09",
+          "2024-04-19"
+        ],
+        "n": 8,
+        "employers": [
+          [
+            "Robert Half",
+            2
+          ],
+          [
+            "University of Louisville",
+            1
+          ],
+          [
+            "Milliman",
+            1
+          ],
+          [
+            "Hunter International Recruiting",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 6
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2016-05-20"
+        ],
+        "n": 9,
+        "employers": [
+          [
+            "ECHOVME",
+            1
+          ],
+          [
+            "Atharva Lifesciences Consulting",
+            1
+          ],
+          [
+            "Synergy Source HR Solutions hiring for An upcoming IT Company",
+            1
+          ],
+          [
+            "Bright Consultants hiring for Bright Consultants - AN ISO 9001:2008 Certified Organisation",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 9
+      }
+    ]
+  },
+  {
+    "title": "HR Coordinator",
+    "n": 43,
+    "weights": {
+      "Human resources": 48.0,
+      "Recruiting": 40.0,
+      "Payroll": 15.5,
+      "Onboarding": 12,
+      "Communication": 11.795,
+      "Sourcing": 10.0,
+      "Excel": 9.2,
+      "Customer service": 5,
+      "Manufacturing": 5,
+      "Microsoft Office": 4.795
+    },
+    "counts": {
+      "Human resources": 43,
+      "Recruiting": 38,
+      "Payroll": 15,
+      "Onboarding": 12,
+      "Communication": 28,
+      "Sourcing": 9,
+      "Excel": 9,
+      "Customer service": 5,
+      "Manufacturing": 5,
+      "Microsoft Office": 13
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-20"
+        ],
+        "n": 22,
+        "employers": [
+          [
+            "Scion Staffing",
+            1
+          ],
+          [
+            "Tyndale Company, Inc.",
+            1
+          ],
+          [
+            "Career Group Companies",
+            1
+          ],
+          [
+            "Vaco",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 10
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-26",
+          "2016-12-21"
+        ],
+        "n": 21,
+        "employers": [
+          [
+            "Placewell HRD Consultants",
+            3
+          ],
+          [
+            "Axis Jobs",
+            3
+          ],
+          [
+            "executive-teams.com",
+            1
+          ],
+          [
+            "Ajax Management Consultants (P) Ltd hiring for Dsquare Technologies",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 21
+      }
+    ]
+  },
+  {
+    "title": "IT Support",
+    "n": 165,
+    "weights": {
+      "Customer service": 112.9,
+      "Technical support": 105.0,
+      "Troubleshooting": 93.0,
+      "Communication": 36.085,
+      "Networking": 33.2,
+      "Human resources": 30.5,
+      "Recruiting": 26.0,
+      "Testing": 24.5,
+      "Engineering": 23.5,
+      "Training": 23.45
+    },
+    "counts": {
+      "Customer service": 105,
+      "Technical support": 102,
+      "Troubleshooting": 91,
+      "Communication": 94,
+      "Networking": 32,
+      "Human resources": 29,
+      "Recruiting": 25,
+      "Testing": 24,
+      "Engineering": 23,
+      "Training": 65
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-22",
+          "2024-04-19"
+        ],
+        "n": 127,
+        "employers": [
+          [
+            "TEKsystems",
+            19
+          ],
+          [
+            "Experis",
+            3
+          ],
+          [
+            "Dice",
+            3
+          ],
+          [
+            "The Reserves Network",
+            2
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "hour",
+            "n": 13,
+            "quartiles": [
+              21.0,
+              26.0,
+              28.5
+            ]
+          },
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 12,
+            "quartiles": [
+              45750.0,
+              50500.0,
+              72262.5
+            ]
+          }
+        ],
+        "missing": 102
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2017-01-04"
+        ],
+        "n": 38,
+        "employers": [
+          [
+            "KVC Consultants Ltd. hiring for Genpact",
+            2
+          ],
+          [
+            "Mani Job Destination hiring for Leading Health Care MNC",
+            2
+          ],
+          [
+            "Bharat Recruitment hiring for US Based MNC",
+            1
+          ],
+          [
+            "Rivera Manpower Services hiring for Dell/ IBM/ Infosys/ Accenture /EY",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 38
+      }
+    ]
+  },
+  {
+    "title": "Logistics Coordinator",
+    "n": 10,
+    "weights": {
+      "Logistics": 11.2,
+      "Excel": 5.7,
+      "Customer service": 5,
+      "Sales": 3.5,
+      "Supply chain": 3.5,
+      "Communication": 3.01,
+      "Negotiation": 2,
+      "Training": 1.75,
+      "Scheduling": 1.05,
+      "Documentation": 0.875
+    },
+    "counts": {
+      "Logistics": 10,
+      "Excel": 5,
+      "Customer service": 5,
+      "Sales": 3,
+      "Supply chain": 3,
+      "Communication": 8,
+      "Negotiation": 2,
+      "Training": 5,
+      "Scheduling": 3,
+      "Documentation": 2
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 10,
+        "employers": [
+          [
+            "US LBM",
+            1
+          ],
+          [
+            "W3Global",
+            1
+          ],
+          [
+            "Trinchero Family Estates",
+            1
+          ],
+          [
+            "Diasorin",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 5
+      }
+    ]
+  },
+  {
+    "title": "Marketing Coordinator",
+    "n": 81,
+    "weights": {
+      "Marketing": 85.0,
+      "Sales": 56.5,
+      "Advertising": 31,
+      "Communication": 19.285,
+      "Business development": 15,
+      "Excel": 14.7,
+      "Social media": 11.5,
+      "Customer service": 9,
+      "Human resources": 8.5,
+      "Lead generation": 8
+    },
+    "counts": {
+      "Marketing": 77,
+      "Sales": 55,
+      "Advertising": 31,
+      "Communication": 49,
+      "Business development": 15,
+      "Excel": 14,
+      "Social media": 11,
+      "Customer service": 9,
+      "Human resources": 8,
+      "Lead generation": 8
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 52,
+        "employers": [
+          [
+            "Millennium Recruiting, Inc.",
+            11
+          ],
+          [
+            "HardHead",
+            2
+          ],
+          [
+            "Standup Promotions",
+            2
+          ],
+          [
+            "First Class Marketing",
+            2
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 12,
+            "quartiles": [
+              44875.0,
+              50000.0,
+              51375.0
+            ]
+          }
+        ],
+        "missing": 37
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2016-12-26"
+        ],
+        "n": 29,
+        "employers": [
+          [
+            "Confidential",
+            2
+          ],
+          [
+            "ELECTROLAB INDIA PVT. LTD.",
+            2
+          ],
+          [
+            "Exuberant Technology",
+            2
+          ],
+          [
+            "Vanrasoft Technologies Pvt. Ltd",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 29
+      }
+    ]
+  },
+  {
+    "title": "Mechanical Engineer",
+    "n": 50,
+    "weights": {
+      "Engineering": 58.0,
+      "Manufacturing": 25,
+      "Testing": 14,
+      "Construction": 14.0,
+      "Design": 14.0,
+      "AutoCAD": 11.0,
+      "Project management": 8,
+      "SolidWorks": 7.2,
+      "Communication": 6.3,
+      "Excel": 6
+    },
+    "counts": {
+      "Engineering": 48,
+      "Manufacturing": 25,
+      "Testing": 14,
+      "Construction": 13,
+      "Design": 35,
+      "AutoCAD": 10,
+      "Project management": 8,
+      "SolidWorks": 7,
+      "Communication": 16,
+      "Excel": 6
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 33,
+        "employers": [
+          [
+            "Ingersoll Rand",
+            2
+          ],
+          [
+            "National Institute of Standards and Technology (NIST)",
+            2
+          ],
+          [
+            "Energy Jobline",
+            2
+          ],
+          [
+            "SAIC",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 27
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2017-01-11"
+        ],
+        "n": 17,
+        "employers": [
+          [
+            "Axis Jobs",
+            2
+          ],
+          [
+            "Freelancer - Raj Sharma",
+            2
+          ],
+          [
+            "Freelancer-Wungreichon hiring for Grace Consultant",
+            1
+          ],
+          [
+            "Phillips HVC consulting Pvt Ltd",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 17
+      }
+    ]
+  },
+  {
+    "title": "Network Engineer",
+    "n": 30,
+    "weights": {
+      "Engineering": 20.2,
+      "Networking": 19.7,
+      "Troubleshooting": 11.5,
+      "Python": 6.5,
+      "Technical support": 6,
+      "Design": 5.95,
+      "AWS": 5.5,
+      "Testing": 5,
+      "Documentation": 4.725,
+      "Azure": 4.5
+    },
+    "counts": {
+      "Engineering": 18,
+      "Networking": 17,
+      "Troubleshooting": 10,
+      "Python": 6,
+      "Technical support": 6,
+      "Design": 15,
+      "AWS": 5,
+      "Testing": 5,
+      "Documentation": 12,
+      "Azure": 4
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-23",
+          "2024-04-19"
+        ],
+        "n": 27,
+        "employers": [
+          [
+            "TEKsystems",
+            3
+          ],
+          [
+            "ClearanceJobs",
+            3
+          ],
+          [
+            "Apex Systems",
+            3
+          ],
+          [
+            "Dice",
+            3
+          ]
+        ],
+        "salary": [],
+        "missing": 21
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-25",
+          "2016-09-02"
+        ],
+        "n": 3,
+        "employers": [
+          [
+            "Space IT Solutions hiring for US Based MNC",
+            1
+          ],
+          [
+            "Freelancer - Amit Kumar",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 3
+      }
+    ]
+  },
+  {
+    "title": "Operations Analyst",
+    "n": 7,
+    "weights": {
+      "Accounting": 3.5,
+      "Engineering": 3,
+      "Excel": 2,
+      "Sales": 2,
+      "Agile": 2,
+      "Contract management": 2,
+      "Economics": 2,
+      "Human resources": 2,
+      "Quality control": 2,
+      "Technical support": 2
+    },
+    "counts": {
+      "Accounting": 3,
+      "Engineering": 3,
+      "Excel": 2,
+      "Sales": 2,
+      "Agile": 2,
+      "Contract management": 2,
+      "Economics": 2,
+      "Human resources": 2,
+      "Quality control": 2,
+      "Technical support": 2
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-17",
+          "2024-04-19"
+        ],
+        "n": 7,
+        "employers": [
+          [
+            "Inter-American Development Bank",
+            2
+          ],
+          [
+            "Siteimprove",
+            1
+          ],
+          [
+            "WTW",
+            1
+          ],
+          [
+            "Global Atlantic Financial Group",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 5
+      }
+    ]
+  },
+  {
+    "title": "Pharmacy Technician",
+    "n": 82,
+    "weights": {
+      "Customer service": 35.1,
+      "Patient care": 26,
+      "Nursing": 21.5,
+      "Training": 19.005,
+      "Mathematics": 12.2,
+      "Data entry": 10,
+      "Communication": 7.945,
+      "Human resources": 7.2,
+      "Recruiting": 7,
+      "Banking": 6.0
+    },
+    "counts": {
+      "Customer service": 31,
+      "Patient care": 26,
+      "Nursing": 21,
+      "Training": 47,
+      "Mathematics": 10,
+      "Data entry": 10,
+      "Communication": 20,
+      "Human resources": 6,
+      "Recruiting": 7,
+      "Banking": 5
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-25",
+          "2024-04-19"
+        ],
+        "n": 82,
+        "employers": [
+          [
+            "Cardinal Health",
+            8
+          ],
+          [
+            "CPS",
+            5
+          ],
+          [
+            "UVA Health",
+            4
+          ],
+          [
+            "Onco360 Oncology Pharmacy",
+            3
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "hour",
+            "n": 15,
+            "quartiles": [
+              18.55,
+              20.8,
+              26.72
+            ]
+          }
+        ],
+        "missing": 66
+      }
+    ]
+  },
+  {
+    "title": "Project Coordinator",
+    "n": 36,
+    "weights": {
+      "Project management": 18.7,
+      "Excel": 15.5,
+      "Sales": 12.0,
+      "Communication": 11.34,
+      "Engineering": 10,
+      "Customer service": 9.7,
+      "Recruiting": 8.5,
+      "Microsoft Office": 7.525,
+      "Construction": 7.5,
+      "Training": 7.07
+    },
+    "counts": {
+      "Project management": 17,
+      "Excel": 15,
+      "Sales": 11,
+      "Communication": 31,
+      "Engineering": 10,
+      "Customer service": 9,
+      "Recruiting": 8,
+      "Microsoft Office": 21,
+      "Construction": 7,
+      "Training": 19
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-06",
+          "2024-04-19"
+        ],
+        "n": 34,
+        "employers": [
+          [
+            "Vaco",
+            2
+          ],
+          [
+            "The University of Kansas",
+            2
+          ],
+          [
+            "Convergint",
+            2
+          ],
+          [
+            "Cosm",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 25
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2016-09-02",
+          "2016-12-26"
+        ],
+        "n": 2,
+        "employers": [
+          [
+            "Moguls Online Private Limited",
+            1
+          ],
+          [
+            "Smartdrive Systems India Pvt Ltd.",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 2
+      }
+    ]
+  },
+  {
+    "title": "QA Engineer",
+    "n": 39,
+    "weights": {
+      "Testing": 35.5,
+      "Engineering": 28.2,
+      "Recruiting": 9.5,
+      "Communication": 8.05,
+      "Design": 7.175,
+      "Agile": 6.5,
+      "Selenium": 6.5,
+      "Troubleshooting": 5.5,
+      "Networking": 5.2,
+      "Documentation": 4.2
+    },
+    "counts": {
+      "Testing": 32,
+      "Engineering": 25,
+      "Recruiting": 8,
+      "Communication": 22,
+      "Design": 19,
+      "Agile": 6,
+      "Selenium": 6,
+      "Troubleshooting": 5,
+      "Networking": 5,
+      "Documentation": 12
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-02",
+          "2024-04-19"
+        ],
+        "n": 28,
+        "employers": [
+          [
+            "Actalent",
+            2
+          ],
+          [
+            "Dice",
+            2
+          ],
+          [
+            "SKF Group",
+            1
+          ],
+          [
+            "TalentBurst, an Inc 5000 company",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 22
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-27",
+          "2016-10-11"
+        ],
+        "n": 11,
+        "employers": [
+          [
+            "Bharat Recruitment hiring for US Based MNC",
+            1
+          ],
+          [
+            "executive-teams.com",
+            1
+          ],
+          [
+            "MCS Technologies PVT LTD",
+            1
+          ],
+          [
+            "N.G Technologies Pvt Ltd.",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 11
+      }
+    ]
+  },
+  {
+    "title": "Quality Engineer",
+    "n": 42,
+    "weights": {
+      "Engineering": 41.2,
+      "Manufacturing": 33.5,
+      "Testing": 17.0,
+      "Statistics": 10.5,
+      "Excel": 9.5,
+      "Auditing": 8.5,
+      "Quality control": 8.5,
+      "Communication": 8.4,
+      "Recruiting": 8,
+      "Design": 7.525
+    },
+    "counts": {
+      "Engineering": 37,
+      "Manufacturing": 32,
+      "Testing": 16,
+      "Statistics": 10,
+      "Excel": 9,
+      "Auditing": 8,
+      "Quality control": 8,
+      "Communication": 22,
+      "Recruiting": 8,
+      "Design": 18
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-25",
+          "2024-04-19"
+        ],
+        "n": 38,
+        "employers": [
+          [
+            "Cleveland-Cliffs",
+            3
+          ],
+          [
+            "SKF Group",
+            2
+          ],
+          [
+            "Costco Wholesale",
+            2
+          ],
+          [
+            "CPC - Colder Products Company",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 31
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-12-01",
+          "2016-11-04"
+        ],
+        "n": 4,
+        "employers": [
+          [
+            "Confident Group",
+            1
+          ],
+          [
+            "Space IT Solutions hiring for US Based MNC",
+            1
+          ],
+          [
+            "Pentagon Global Solutions Limited",
+            1
+          ],
+          [
+            "Re-route Dreams Consultancy LLP",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 4
+      }
+    ]
+  },
+  {
+    "title": "Recruiter",
+    "n": 100,
+    "weights": {
+      "Recruiting": 104.7,
+      "Human resources": 69.0,
+      "Sourcing": 42.7,
+      "Sales": 27.4,
+      "Networking": 24.5,
+      "Communication": 22.19,
+      "Marketing": 14.4,
+      "Business development": 14,
+      "Customer service": 11.7,
+      "Training": 10.325
+    },
+    "counts": {
+      "Recruiting": 97,
+      "Human resources": 66,
+      "Sourcing": 41,
+      "Sales": 25,
+      "Networking": 24,
+      "Communication": 58,
+      "Marketing": 13,
+      "Business development": 14,
+      "Customer service": 11,
+      "Training": 29
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 47,
+        "employers": [
+          [
+            "Harnham",
+            5
+          ],
+          [
+            "Aerotek",
+            4
+          ],
+          [
+            "Phaidon International",
+            3
+          ],
+          [
+            "Samaritas",
+            1
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 14,
+            "quartiles": [
+              53125.0,
+              58750.0,
+              77500.0
+            ]
+          }
+        ],
+        "missing": 31
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2016-12-24"
+        ],
+        "n": 53,
+        "employers": [
+          [
+            "Confidential",
+            7
+          ],
+          [
+            "ANS Affiliate Solutions (P) Ltd",
+            3
+          ],
+          [
+            "Enrich Solutions hiring for H.R Recruiter",
+            1
+          ],
+          [
+            "XALAN TECH",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 53
+      }
+    ]
+  },
+  {
+    "title": "Registered Nurse",
+    "n": 27,
+    "weights": {
+      "Nursing": 29.0,
+      "Patient care": 9,
+      "Training": 4.375,
+      "Recruiting": 4,
+      "Customer service": 3.2,
+      "Leadership": 2.8,
+      "Documentation": 2.625,
+      "Communication": 2.1,
+      "Scheduling": 2.1,
+      "Research": 1.75
+    },
+    "counts": {
+      "Nursing": 24,
+      "Patient care": 9,
+      "Training": 11,
+      "Recruiting": 4,
+      "Customer service": 3,
+      "Leadership": 8,
+      "Documentation": 7,
+      "Communication": 6,
+      "Scheduling": 6,
+      "Research": 5
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 27,
+        "employers": [
+          [
+            "Connected Health Care",
+            4
+          ],
+          [
+            "Ciena Healthcare",
+            3
+          ],
+          [
+            "Life Care Centers of America",
+            2
+          ],
+          [
+            "BAYADA Home Health Care",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 22
+      }
+    ]
+  },
+  {
+    "title": "Research Assistant",
+    "n": 30,
+    "weights": {
+      "Recruiting": 14.0,
+      "Research": 11.9,
+      "Excel": 9.5,
+      "Data analysis": 8,
+      "Testing": 8,
+      "Communication": 6.125,
+      "Data entry": 5,
+      "Patient care": 5,
+      "Training": 4.375,
+      "Project management": 3.5
+    },
+    "counts": {
+      "Recruiting": 13,
+      "Research": 28,
+      "Excel": 8,
+      "Data analysis": 8,
+      "Testing": 8,
+      "Communication": 16,
+      "Data entry": 5,
+      "Patient care": 5,
+      "Training": 11,
+      "Project management": 3
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-24",
+          "2024-04-20"
+        ],
+        "n": 30,
+        "employers": [
+          [
+            "Boston Children's Hospital",
+            4
+          ],
+          [
+            "Yale University",
+            3
+          ],
+          [
+            "Houston Methodist",
+            2
+          ],
+          [
+            "The Johns Hopkins University",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 27
+      }
+    ]
+  },
+  {
+    "title": "Sales Representative",
+    "n": 804,
+    "weights": {
+      "Sales": 867.8,
+      "Customer service": 390.2,
+      "Marketing": 215.2,
+      "Communication": 179.83,
+      "Training": 136.78,
+      "Recruiting": 114,
+      "CRM": 83.1,
+      "Excel": 68.9,
+      "Business development": 66.5,
+      "Negotiation": 49.2
+    },
+    "counts": {
+      "Sales": 791,
+      "Customer service": 368,
+      "Marketing": 212,
+      "Communication": 481,
+      "Training": 377,
+      "Recruiting": 114,
+      "CRM": 80,
+      "Excel": 66,
+      "Business development": 65,
+      "Negotiation": 48
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-15",
+          "2024-04-19"
+        ],
+        "n": 756,
+        "employers": [
+          [
+            "Bath & Body Works",
+            49
+          ],
+          [
+            "Signet Jewelers",
+            28
+          ],
+          [
+            "DICK'S Sporting Goods",
+            24
+          ],
+          [
+            "Camping World",
+            18
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 79,
+            "quartiles": [
+              54750.0,
+              65000.0,
+              85750.0
+            ]
+          },
+          {
+            "currency": "USD",
+            "unit": "hour",
+            "n": 78,
+            "quartiles": [
+              16.0,
+              17.5,
+              20.54
+            ]
+          }
+        ],
+        "missing": 599
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2017-01-07"
+        ],
+        "n": 48,
+        "employers": [
+          [
+            "cyberindigo net pvt ltd",
+            3
+          ],
+          [
+            "Axis Jobs",
+            2
+          ],
+          [
+            "Shivalik Recruiters hiring for Technical sales",
+            2
+          ],
+          [
+            "Confident Group",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 48
+      }
+    ]
+  },
+  {
+    "title": "Security Analyst",
+    "n": 8,
+    "weights": {
+      "Networking": 5,
+      "Python": 3.4,
+      "Auditing": 3,
+      "Cybersecurity": 3,
+      "Testing": 3,
+      "Linux": 2,
+      "Engineering": 2,
+      "Communication": 1.75,
+      "Training": 1.225,
+      "Research": 0.875
+    },
+    "counts": {
+      "Networking": 5,
+      "Python": 3,
+      "Auditing": 3,
+      "Cybersecurity": 3,
+      "Testing": 3,
+      "Linux": 2,
+      "Engineering": 2,
+      "Communication": 5,
+      "Training": 3,
+      "Research": 2
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-09",
+          "2024-04-18"
+        ],
+        "n": 8,
+        "employers": [
+          [
+            "Oklahoma City Thunder",
+            1
+          ],
+          [
+            "DRS IT Solutions Inc",
+            1
+          ],
+          [
+            "Organizational Partners Consulting Group (OP Consulting Group LLC)",
+            1
+          ],
+          [
+            "Infojini Inc",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 6
+      }
+    ]
+  },
+  {
+    "title": "Software Developer",
+    "n": 188,
+    "weights": {
+      "Engineering": 113.4,
+      "Java": 96.6,
+      "Testing": 94.0,
+      "SQL": 59.5,
+      "Python": 52.6,
+      "Design": 49.42,
+      "Agile": 48.4,
+      "C++": 48.3,
+      "JavaScript": 44.6,
+      "C#": 35.0
+    },
+    "counts": {
+      "Engineering": 105,
+      "Java": 90,
+      "Testing": 90,
+      "SQL": 56,
+      "Python": 49,
+      "Design": 130,
+      "Agile": 47,
+      "C++": 46,
+      "JavaScript": 43,
+      "C#": 32
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-15",
+          "2024-04-19"
+        ],
+        "n": 140,
+        "employers": [
+          [
+            "Open Systems Technologies",
+            8
+          ],
+          [
+            "Dice",
+            8
+          ],
+          [
+            "Experis",
+            3
+          ],
+          [
+            "Actalent",
+            3
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 43,
+            "quartiles": [
+              105135.25,
+              139500.0,
+              175000.0
+            ]
+          }
+        ],
+        "missing": 91
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-22",
+          "2017-01-05"
+        ],
+        "n": 48,
+        "employers": [
+          [
+            "Local Job Search",
+            5
+          ],
+          [
+            "Axis Jobs",
+            3
+          ],
+          [
+            "Ankit Bhatnagar Consultant",
+            2
+          ],
+          [
+            "N.G Technologies Pvt Ltd.",
+            2
+          ]
+        ],
+        "salary": [],
+        "missing": 48
+      }
+    ]
+  },
+  {
+    "title": "Teacher",
+    "n": 319,
+    "weights": {
+      "Teaching": 270.7,
+      "Training": 64.68,
+      "Communication": 48.65,
+      "Mathematics": 35.0,
+      "Testing": 31.5,
+      "Classroom management": 28.2,
+      "Recruiting": 25,
+      "Leadership": 20.965,
+      "Excel": 19,
+      "Human resources": 19
+    },
+    "counts": {
+      "Teaching": 236,
+      "Training": 157,
+      "Communication": 130,
+      "Mathematics": 33,
+      "Testing": 31,
+      "Classroom management": 28,
+      "Recruiting": 25,
+      "Leadership": 57,
+      "Excel": 19,
+      "Human resources": 19
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-03-25",
+          "2024-04-20"
+        ],
+        "n": 309,
+        "employers": [
+          [
+            "Clark County School District",
+            38
+          ],
+          [
+            "Maxim Healthcare Staffing",
+            29
+          ],
+          [
+            "The Learning Experience",
+            26
+          ],
+          [
+            "La Petite Academy",
+            19
+          ]
+        ],
+        "salary": [
+          {
+            "currency": "USD",
+            "unit": "year",
+            "n": 20,
+            "quartiles": [
+              60487.89,
+              74482.5,
+              79483.61
+            ]
+          },
+          {
+            "currency": "USD",
+            "unit": "hour",
+            "n": 16,
+            "quartiles": [
+              18.31,
+              19.75,
+              22.01
+            ]
+          }
+        ],
+        "missing": 273
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-11-25",
+          "2016-12-24"
+        ],
+        "n": 10,
+        "employers": [
+          [
+            "Vishwa Vidyapeeth",
+            2
+          ],
+          [
+            "UrbanPro",
+            2
+          ],
+          [
+            "LeapStart",
+            1
+          ],
+          [
+            "IOTA LEARNING",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 10
+      }
+    ]
+  },
+  {
+    "title": "Web Developer",
+    "n": 29,
+    "weights": {
+      "JavaScript": 21.0,
+      "HTML": 19.2,
+      "CSS": 14.5,
+      "React": 11.5,
+      "Testing": 10.5,
+      "Angular": 9.0,
+      "Design": 8.225,
+      "Java": 7,
+      "Agile": 7,
+      "SQL": 7
+    },
+    "counts": {
+      "JavaScript": 20,
+      "HTML": 18,
+      "CSS": 14,
+      "React": 10,
+      "Testing": 9,
+      "Angular": 8,
+      "Design": 22,
+      "Java": 7,
+      "Agile": 7,
+      "SQL": 7
+    },
+    "sources": [
+      {
+        "source": "linkedin_jobs",
+        "market": "US",
+        "period": [
+          "2024-04-05",
+          "2024-04-19"
+        ],
+        "n": 18,
+        "employers": [
+          [
+            "Piper Companies",
+            1
+          ],
+          [
+            "TEKsystems",
+            1
+          ],
+          [
+            "Sphera",
+            1
+          ],
+          [
+            "Dice",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 12
+      },
+      {
+        "source": "naukri_jobs",
+        "market": "India",
+        "period": [
+          "2015-12-29",
+          "2016-10-26"
+        ],
+        "n": 11,
+        "employers": [
+          [
+            "ACTION FOR INDIA",
+            1
+          ],
+          [
+            "Niswey",
+            1
+          ],
+          [
+            "Dekorate Solutions Pvt. Ltd.",
+            1
+          ],
+          [
+            "Axcess Consultancy services",
+            1
+          ]
+        ],
+        "salary": [],
+        "missing": 11
+      }
+    ]
+  }
+]

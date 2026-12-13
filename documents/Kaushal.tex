@@ -1,0 +1,141 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{graphicx,xcolor,booktabs,amsmath,fancyhdr}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{103B40}
+\definecolor{green}{HTML}{08725F}
+\hypersetup{colorlinks=true,linkcolor=green,urlcolor=green,citecolor=green,pdftitle={Kaushal},pdfauthor={Prakhar Mishra}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\color{green}KAUSHAL}\fancyhead[R]{\sffamily HBTU Kanpur \quad Mathematics}\fancyfoot[R]{\sffamily\thepage}
+\setlength\parindent{0pt}\setlength\parskip{7pt}\linespread{1.12}
+\newcommand{\chapterpage}[1]{\clearpage\section{#1}}
+\newcommand{\plot}[3]{\begin{center}\includegraphics[width=#1\linewidth]{figures/#2.png}\par{\small\sffamily\color{green}#3}\end{center}}
+\begin{document}
+\begin{titlepage}\color{ink}
+{\sffamily\large DEPARTMENT OF MATHEMATICS \hfill HBTU KANPUR}\par
+\color{green}\rule{\linewidth}{1.2pt}\vspace{17mm}
+\par\scalebox{2.5}{\Huge\bfseries Kaushal}\par
+{\LARGE\color{ink}Explaining career recommendations through\\[3pt] skills in resumes and job advertisements}\par
+\vspace{7mm}
+\includegraphics[width=\linewidth,height=83mm,keepaspectratio]{figures/map.png}
+\vfill
+{\sffamily\color{ink}\large Project report \hfill 14 December 2026}\par
+\rule{\linewidth}{.7pt}
+\begin{minipage}[t]{.49\linewidth}\sffamily Submitted by\\[5pt]\Large Prakhar Mishra\\\normalsize Roll number 230137003\end{minipage}
+\begin{minipage}[t]{.49\linewidth}\sffamily Under the supervision of\\[5pt]\Large Professor Rekha Bali\\\normalsize Department of Mathematics\\HBTU Kanpur\end{minipage}
+\end{titlepage}
+\section*{Abstract}\addcontentsline{toc}{section}{Abstract}
+A student who lists SQL and Excel can reasonably ask two questions. Which jobs mention those tools, and what additional evidence would make the match stronger? Kaushal answers both questions using a vocabulary shared by resumes and job advertisements. The analysis aligns 148,333 input rows from three collections. After cleaning, 123,481 documents remain, of which 2,476 are resumes. A narrower catalogue supports comparisons with 34 early-career roles.
+
+The study tests whether knowing some of a document's skills helps recover another. On 20,679 eligible held-out documents, a co-occurrence method recovered the hidden term in its first five suggestions in 46.55\% of cases. A frequency baseline achieved 35.45\%. This difference supports the use of context in skill discovery. The experiment does not measure recruitment outcomes.
+
+The local application exposes matching terms, supporting evidence and simulated changes. Separate labour statistics provide international context. Estimates of historical pay rely on explicit assumptions because the underlying occupational surveys rarely identify exact job titles.
+\subsection*{Acknowledgements}
+I thank Professor Rekha Bali, Department of Mathematics, HBTU Kanpur, for supervising this project. I acknowledge the data publishers and the maintainers of the open-source software used for the analysis.
+\subsection*{Scope and authorship}
+The release includes the analysis code, derived tables, local application and report sources. AI assistance supported implementation, drafting and verification. The study uses published data and an illustrative profile. No employer decisions were collected.
+\clearpage\tableofcontents
+\chapterpage{The decision facing a student}
+A job title often hides substantial variation. A data analyst in one firm may spend the week writing queries. Another may spend it explaining forecasts. Counting only title matches would miss that distinction. Kaushal starts with the terms in actual advertisements, then lets the user inspect which ones contributed to each score.
+\subsection{Research questions}
+How concentrated are skill mentions across the pooled collection? How much does co-occurrence improve recovery of a hidden skill? Which parts of a ranking can a student verify or change, and which parts reflect the underlying sample?
+\plot{.76}{profile}{Figure 1. A synthetic profile used to test the local application.}
+The user can import recognized skills from a text-based PDF or DOCX, correct the list and describe projects separately. A document may omit relevant experience. The interface therefore reports missing mentions rather than inferring that a student lacks a capability.
+\chapterpage{What the three sources measure}
+The resume collection describes what applicants wrote \cite{resume}. LinkedIn and Naukri describe what employers advertised \cite{linkedin,naukri}. A resume can mention a tool the applicant no longer uses. An advertisement can list a preference that an employer would waive. Neither document type measures proficiency.
+\plot{.86}{source}{Figure 2. Retained documents by origin, before the early-career filter.}
+The three collections contribute to one analytical table. Retaining source and document type lets us audit composition after pooling. Ads account for 121,005 of 123,481 documents, about 98\%. Consequently, a pooled percentage mostly reflects employer language. It cannot be interpreted as the fraction of students with a skill.
+\subsection{Three denominators}
+The combined study uses all 123,481 retained documents. The separate career sample contains 26,619 documents after applying entry-level rules and cleaning. Title mapping, dates, geography and minimum support reduce the ranking catalogue to 2,999 ads across 34 roles. The resume comparison uses 2,476 resumes. These figures answer different questions and must not be added together.
+\chapterpage{Cleaning and measurement}
+The pipeline aligns identifiers, titles, document bodies, dates, locations and salary fields before concatenation. It normalizes text, resolves aliases and identifies vocabulary terms. Presence is binary within each document. Repeating a term ten times contributes one observation.
+\plot{.84}{clean}{Figure 3. Exclusions from the 148,333 aligned rows.}
+The exclusions sum to 24,852. The retained fraction is $123481/148333=83.25\%$ to two decimals. The near-duplicate stage checks candidate pairs using the Jaccard similarity of text shingles,
+\[
+ J(A,B)=\frac{|A\cap B|}{|A\cup B|}.
+\]
+A candidate must reach 0.90. Candidate generation can miss pairs. A high overlap can also arise when employers share a template. The procedure reduces repetition but cannot establish that every remaining record represents a distinct person or vacancy.
+\subsection{Time coverage}
+The combined table has 99,535 records dated 2024 and only three dated 2023. Another 2,494 lack a year. A sharp increase between the two years would largely reflect collection coverage. The map therefore uses an independent series.
+\chapterpage{Skill prevalence and association}
+For document $i$ and skill $s$, let $X_{is}=1$ when the term appears and zero otherwise. The document frequency is $n_s=\sum_i X_{is}$ and the pooled prevalence is $p_s=n_s/N$. The median document contains five tracked skills. The middle half contains three to eight.
+\plot{.88}{skills}{Figure 4. Share of retained documents mentioning each skill.}
+Communication appears in 60,333 documents. Of these, 22,492 also mention training. This gives $P(T\mid C)=37.28\%$, compared with $P(T)=35.17\%$. Their lift is
+\[
+ \frac{P(T\mid C)}{P(T)}=\frac{22492\cdot123481}{60333\cdot43430}\approx1.06.
+\]
+A large count of joint mentions can therefore coexist with a modest association. When a student already lists communication, training is only slightly more frequent than it is across the collection. The calculation gives no evidence that completing a course would cause a hiring decision.
+\chapterpage{How the ranking works}
+First the selected market and remote preference narrow the postings. A role needs at least three ads and two recurring terms. Up to ten recurring terms contribute to its profile. A non-generic match is necessary before the system recommends that role.
+\subsection{From posting language to weights}
+The base weight $b_s$ adds contributions across ads. Required mentions count 1.5, preferred mentions 1.2 and other mentions 1. A broad term receives a factor of 0.35. For an eligible resume family $f$, define $d_{sf}$ as the positive part of family prevalence minus overall resume prevalence. It is zero without adequate support. The final weight is
+\[
+ w_s=b_s(1-0.35p_s+0.50d_{sf}).
+\]
+Thus a common term receives a discount. A term unusually frequent in a matching resume family can regain weight. The adjustment cannot introduce a requirement absent from the ads.
+\subsection{Coverage and evidence}
+Let $K$ contain recognized skills and $E$ those found in supporting fields such as projects, internships or coursework. For a role with term set $R$, define
+\[
+ C(S)=100\frac{\sum_{s\in R\cap S}w_s}{\sum_{s\in R}w_s}.
+\]
+The ATS-style indicator is $C(K)$. With supporting terms, overall fit is $0.75C(K)+0.25C(E)$. Without any supporting terms, fit equals coverage. Education and proficiency notes are not scored. Semantic similarity and eligibility do not enter this release's live score.
+\subsection{One change at a time}
+The roadmap adds each missing term to $K$ while leaving $E$ unchanged. It counts how many additional postings reach the configured 60\% threshold. Gains can overlap, so adding two displayed gains need not predict their joint effect.
+\chapterpage{Worked example}
+Consider a student who enters Python, SQL, statistics and Excel, then describes using SQL and Excel for sales forecasting. All markets are enabled. The student supplies no hypothetical skills for the current ranking.
+\plot{.78}{fit}{Figure 5. Current fit for the five recommended roles.}
+Sales Representative ranks first. Removing only the word sales moves Data Analyst to first place with the same 37.7\% fit. Sales Representative leaves the top five. This illustrates why a student should inspect recognized terms and why a ranking based on language deserves review.
+\plot{.97}{score}{Figure 6. The Data Analyst report separates coverage from fit.}
+For Data Analyst the rounded components give $0.75(41.3)+0.25(26.7)=37.65$. The displayed fit is 37.7\%. Among 58 historical postings, 28 mention data analysis. Adding this term alone increases the modeled fit by 14.2 percentage points and brings two more ads above the threshold. A credible next step is to document the actual analysis, including a baseline forecast and a measured error.
+\chapterpage{Evaluation and its limits}
+Identical skill sets stay on the same side of a deterministic split. The training sample contains 98,829 documents and the holdout contains 24,652. In each of 20,679 holdout documents with at least three terms, the procedure hides one term using a seeded hash. Both methods exclude terms already visible.
+\[
+ S(t\mid K)=\sum_{s\in K}\frac{n_{st}}{n_s},
+ \qquad \mathrm{Hit@}k=\frac{1}{m}\sum_{i=1}^m \mathbf{1}\{t_i\in L_{i,k}\}.
+\]
+The baseline orders candidates by training frequency. The alternative adds conditional frequencies from the visible terms. Here $L_{i,k}$ is the list of the first $k$ suggestions and $t_i$ is the hidden skill.
+\plot{.84}{test}{Figure 7. Hidden terms recovered in the first one or five positions.}
+Co-occurrence recovered 9,627 hidden terms in five guesses against 7,331 for frequency. The difference is 2,296 documents, or 11.10 percentage points. The stronger method still missed 11,052 terms. This test evaluates contextual skill recovery. Validating career recommendations themselves would require a separate study with independently rated roles.
+\chapterpage{Structure in the pooled data}
+An exploratory clustering analysis asks whether similar skill profiles form distinct groups. A silhouette near zero indicates that many documents lie close to another cluster. Adjusted Rand agreement measures how consistently two partitions assign pairs of records together after accounting for chance.
+\begin{center}\begin{tabular}{rrrr}\toprule
+Clusters & Diagnostic sample & Silhouette & Agreement\\\midrule
+8&3,000&0.1348&0.5091\\
+16&3,000&0.1361&0.5451\\
+24&3,000&0.1357&0.5215\\\bottomrule
+\end{tabular}\end{center}
+Sixteen clusters give the highest values among these trials. The silhouette improvement over eight clusters is only 0.0013. These scores do not support treating clusters as sharply separated careers. A communication-heavy profile can occur in sales, recruitment and service work.
+\subsection{How to read the dashboard}
+The map shows the employment share of the population aged 15 and above or unemployment as a share of the labour force \cite{world}. The denominator changes with the selector. A fall in unemployment can occur alongside a fall in participation. The two rates need not sum to 100\%.
+\plot{.84}{map}{Figure 8. Country selection and a seven-year comparison.}
+\chapterpage{Historical salary estimates}
+The Indian estimates use annualized regular earnings in the Periodic Labour Force Survey \cite{plfs}. A job-title reference determines a percentile in the 2025 weighted occupational distribution. Clipping to the 10th through 90th percentiles limits tail sensitivity. For each year the reference is multiplied by the ratio of that year's pay at the selected percentile to the corresponding 2025 value.
+\plot{.85}{pay}{Figure 9. Data Analyst estimates in separate currencies and scales.}
+For the United States, the analogous ratio uses annual occupational medians from OEWS \cite{bls}. Role references come from posting or salary sites \cite{pay}. The series assume a stable relationship between each title and its broader occupation. Titles can share the same underlying trend. Values are nominal and combine experience levels.
+Indian codes changed in 2021--22. Calendar 2024 overlaps the previous survey year, and 2025 introduced a redesign. US samples overlap and definitions change. A current reference sometimes substitutes for the 2025 base. These estimates are unsuitable for inferring individual raises or comparing purchasing power.
+\chapterpage{Implementation and conclusions}
+The Streamlit workspace starts a local FastAPI service on a free loopback port. The existing React explorer retains the map, comparison panels, upload workflow and separate role windows. Streamlit adds a direct skill-frequency comparison and document downloads. The package stores the compiled interface so a demonstration does not need Node.js.
+\subsection{Verification and privacy}
+The release stores resume counts, term pairs and aggregated posting patterns. It omits original resumes, free-text postings and private download caches. A regression check compares the full ranked response with a stored synthetic case for each market and remote combination. An end-to-end browser test checks the role window and profile clearing. These checks establish software behaviour for the tested cases.
+\subsection{Conclusion}
+In this collection, a short list based on co-occurrence recovered substantially more hidden skills than a frequency list. The worked example also shows the cost of taking a word literally. A forecast about sales can make a sales job rank above an analyst job. Showing the recognized terms gives the student a way to question that result.
+A stronger follow-up would ask independent reviewers to rank plausible roles for a held-out set of student profiles. Measuring agreement with those rankings, broken down by market and occupation, would test the actual decision that students face. Until then, the score is a starting point for investigation.
+\subsection{Reproduction}
+Run \texttt{python verify.py} and then \texttt{streamlit run streamlit\_app.py} from the package root. The \texttt{documents} directory contains this source, the graphics and the script for the statistical plots. Appendix A reproduces the archived analytical exhibits in their original form.
+\clearpage\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\bibitem{resume} S. Bhawal. \href{https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset}{Resume Dataset}. Kaggle. Resume texts and occupational categories.
+\bibitem{linkedin} Arshkon. \href{https://www.kaggle.com/datasets/arshkon/linkedin-job-postings}{LinkedIn Job Postings}. Kaggle. Posting text, dates and pay fields.
+\bibitem{naukri} PromptCloud. \href{https://www.kaggle.com/datasets/PromptCloudHQ/jobs-on-naukricom}{Jobs on Naukri.com}. Kaggle. Indian job advertisements.
+\bibitem{world} World Bank. World Development Indicators. \href{https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS}{Unemployment} and \href{https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS}{employment-to-population ratio}. Modelled ILO estimates. Boundaries from \href{https://www.naturalearthdata.com/}{Natural Earth}.
+\bibitem{plfs} Ministry of Statistics and Programme Implementation, India. \href{https://microdata.gov.in/nada/index.php/catalog/213/variable/V307}{Periodic Labour Force Survey, regular earnings}. \href{https://github.com/melvin-kunjumon/plfs_india/tree/52a8e608d6626d613700ed33faf10bf3778e5cf4}{Harmonized survey files}. \href{https://www.dge.gov.in/sites/default/files/2024-05/AnnualReportPLFS2021-22F.pdf}{2021--22 classification notes}.
+\bibitem{bls} US Bureau of Labor Statistics. \href{https://www.bls.gov/oes/tables.htm}{Occupational Employment and Wage Statistics, national tables}. See \href{https://www.bls.gov/oes/oes_ques.htm}{comparability cautions}.
+\bibitem{pay} \href{https://www.indeed.com/career/data-analyst/salaries}{Indeed US}, \href{https://in.indeed.com/career/data-analyst/salaries}{Indeed India} and \href{https://www.glassdoor.co.in/Salaries/software-developer-salary-SRCH_KO0\%2C18.htm}{Glassdoor India}. Dated salary references by title. Individual links and dates appear in each role report.
+\end{thebibliography}
+\clearpage\phantomsection\addcontentsline{toc}{section}{Appendix A. Combined study exhibits}
+\newcount\pgno\pgno=1
+\loop
+\thispagestyle{empty}\noindent\includegraphics[page=\the\pgno,width=\linewidth,height=.98\textheight,keepaspectratio]{../output/pdf/career_discovery_analysis.pdf}\clearpage
+\advance\pgno by1
+\ifnum\pgno<18\repeat
+\end{document}
+

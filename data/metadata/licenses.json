@@ -1,0 +1,79 @@
+{
+  "kaggle_resume": {
+    "url": "https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset",
+    "publisher": "snehaanbhawal",
+    "license": "CC0",
+    "provider_version": "1",
+    "origin": "LiveCareer resume collection",
+    "reviewer": "Codex metadata review",
+    "checked": "2026-12-12T22:41:51.987968+00:00",
+    "decision": "local aggregate only",
+    "limitations": "No raw redistribution. Local noncommercial academic analysis only. Upstream rights not independently certified. Original retrieval time unknown."
+  },
+  "updated_resume": {
+    "url": "https://www.kaggle.com/datasets/gauravduttakiit/resume-dataset",
+    "publisher": "gauravduttakiit",
+    "license": "unknown",
+    "provider_version": null,
+    "origin": "403 forbidden",
+    "reviewer": "Codex metadata review",
+    "checked": "2026-12-12T22:41:51.995354+00:00",
+    "decision": "excluded",
+    "limitations": "No raw redistribution. Local noncommercial academic analysis only. Upstream rights not independently certified. Original retrieval time unknown."
+  },
+  "career_corpus": {
+    "url": "https://data.mendeley.com/datasets/wzzwn37gmd/1",
+    "publisher": "Mendeley Data",
+    "license": "CC BY 4.0",
+    "provider_version": "1",
+    "origin": "Mendeley workbook blocked by browser challenge",
+    "reviewer": "Codex metadata review",
+    "checked": "2026-12-12T22:41:51.995354+00:00",
+    "decision": "excluded",
+    "limitations": "No raw redistribution. Local noncommercial academic analysis only. Upstream rights not independently certified. Original retrieval time unknown."
+  },
+  "resume_fit": {
+    "url": "https://huggingface.co/datasets/batuhanmtl/job_resume_fit",
+    "publisher": "batuhanmtl",
+    "license": "other",
+    "provider_version": null,
+    "origin": "derived labels",
+    "reviewer": "Codex metadata review",
+    "checked": "2026-12-12T22:41:51.995354+00:00",
+    "decision": "excluded",
+    "limitations": "No raw redistribution. Local noncommercial academic analysis only. Upstream rights not independently certified. Original retrieval time unknown."
+  },
+  "resume_matching": {
+    "url": "https://huggingface.co/datasets/nonameee12233/job-resume-matching",
+    "publisher": "nonameee12233",
+    "license": "MIT metadata",
+    "provider_version": null,
+    "origin": "upstream unclear",
+    "reviewer": "Codex metadata review",
+    "checked": "2026-12-12T22:41:51.995354+00:00",
+    "decision": "excluded",
+    "limitations": "No raw redistribution. Local noncommercial academic analysis only. Upstream rights not independently certified. Original retrieval time unknown."
+  },
+  "linkedin_jobs": {
+    "url": "https://www.kaggle.com/datasets/arshkon/linkedin-job-postings",
+    "publisher": "arshkon",
+    "license": "CC BY-SA 4.0",
+    "provider_version": "13",
+    "origin": "LinkedIn historical postings",
+    "reviewer": "Codex metadata review",
+    "checked": "2026-12-12T22:41:51.995354+00:00",
+    "decision": "local aggregate only",
+    "limitations": "No raw redistribution. Local noncommercial academic analysis only. Upstream rights not independently certified. Original retrieval time unknown."
+  },
+  "naukri_jobs": {
+    "url": "https://www.kaggle.com/datasets/PromptCloudHQ/jobs-on-naukricom",
+    "publisher": "PromptCloudHQ",
+    "license": "CC BY-NC-SA 4.0",
+    "provider_version": "1",
+    "origin": "Naukri historical listings",
+    "reviewer": "Codex metadata review",
+    "checked": "2026-12-12T22:41:51.995354+00:00",
+    "decision": "local aggregate only",
+    "limitations": "No raw redistribution. Local noncommercial academic analysis only. Upstream rights not independently certified. Original retrieval time unknown."
+  }
+}

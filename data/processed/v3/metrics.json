@@ -1,0 +1,1299 @@
+{
+  "task": "Resume category retrieval, single source label proxy only",
+  "splits": {
+    "dev": {
+      "skills": {
+        "n": 255,
+        "precision5": 0.15372549019607845,
+        "recall5": 0.7686274509803922,
+        "mrr": 0.5703474785094709,
+        "ndcg5": 0.6021613992324955,
+        "top1": 0.403921568627451
+      },
+      "tfidf": {
+        "n": 255,
+        "precision5": 0.15215686274509804,
+        "recall5": 0.7607843137254902,
+        "mrr": 0.5706166950676148,
+        "ndcg5": 0.6001590191169293,
+        "top1": 0.40784313725490196
+      },
+      "MiniLM": {
+        "n": 255,
+        "precision5": 0.15529411764705883,
+        "recall5": 0.7764705882352941,
+        "mrr": 0.5975265743281587,
+        "ndcg5": 0.6235249620397061,
+        "top1": 0.45098039215686275
+      },
+      "hybrid": {
+        "n": 255,
+        "precision5": 0.1607843137254902,
+        "recall5": 0.803921568627451,
+        "mrr": 0.6123183803893147,
+        "ndcg5": 0.6449266962618687,
+        "top1": 0.4588235294117647
+      }
+    },
+    "test": {
+      "skills": {
+        "n": 250,
+        "precision5": 0.148,
+        "recall5": 0.74,
+        "mrr": 0.5505543372348326,
+        "ndcg5": 0.5773891573242217,
+        "top1": 0.392
+      },
+      "tfidf": {
+        "n": 250,
+        "precision5": 0.1496,
+        "recall5": 0.748,
+        "mrr": 0.5686826800075084,
+        "ndcg5": 0.5926189058648227,
+        "top1": 0.428
+      },
+      "MiniLM": {
+        "n": 250,
+        "precision5": 0.1456,
+        "recall5": 0.728,
+        "mrr": 0.5842946699499331,
+        "ndcg5": 0.5982611958514562,
+        "top1": 0.448
+      },
+      "hybrid": {
+        "n": 250,
+        "precision5": 0.1528,
+        "recall5": 0.764,
+        "mrr": 0.5954900504724034,
+        "ndcg5": 0.6189696030700674,
+        "top1": 0.452
+      }
+    }
+  },
+  "clusters": [
+    {
+      "k": 8,
+      "silhouette": 0.1801612228155136,
+      "stability": 0.9116615186355689,
+      "category_ari": 0.1586491545400046,
+      "groups": [
+        {
+          "n": 288,
+          "skills": [
+            [
+              "Training",
+              189
+            ],
+            [
+              "Excel",
+              154
+            ],
+            [
+              "Microsoft Office",
+              142
+            ],
+            [
+              "Design",
+              137
+            ],
+            [
+              "Communication",
+              131
+            ]
+          ]
+        },
+        {
+          "n": 278,
+          "skills": [
+            [
+              "Accounting",
+              258
+            ],
+            [
+              "Reporting",
+              191
+            ],
+            [
+              "Excel",
+              175
+            ],
+            [
+              "Training",
+              160
+            ],
+            [
+              "Auditing",
+              160
+            ]
+          ]
+        },
+        {
+          "n": 147,
+          "skills": [
+            [
+              "Human resources",
+              147
+            ],
+            [
+              "Training",
+              136
+            ],
+            [
+              "Recruiting",
+              106
+            ],
+            [
+              "Payroll",
+              91
+            ],
+            [
+              "Excel",
+              81
+            ]
+          ]
+        },
+        {
+          "n": 434,
+          "skills": [
+            [
+              "Training",
+              360
+            ],
+            [
+              "Sales",
+              350
+            ],
+            [
+              "Marketing",
+              283
+            ],
+            [
+              "Leadership",
+              270
+            ],
+            [
+              "Customer service",
+              242
+            ]
+          ]
+        },
+        {
+          "n": 351,
+          "skills": [
+            [
+              "Customer service",
+              299
+            ],
+            [
+              "Sales",
+              294
+            ],
+            [
+              "Training",
+              210
+            ],
+            [
+              "Communication",
+              198
+            ],
+            [
+              "Excel",
+              110
+            ]
+          ]
+        },
+        {
+          "n": 279,
+          "skills": [
+            [
+              "Marketing",
+              252
+            ],
+            [
+              "Sales",
+              193
+            ],
+            [
+              "Social media",
+              171
+            ],
+            [
+              "Communication",
+              168
+            ],
+            [
+              "Advertising",
+              152
+            ]
+          ]
+        },
+        {
+          "n": 313,
+          "skills": [
+            [
+              "Design",
+              231
+            ],
+            [
+              "Engineering",
+              221
+            ],
+            [
+              "Training",
+              186
+            ],
+            [
+              "Construction",
+              169
+            ],
+            [
+              "Communication",
+              144
+            ]
+          ]
+        },
+        {
+          "n": 386,
+          "skills": [
+            [
+              "Training",
+              344
+            ],
+            [
+              "Communication",
+              223
+            ],
+            [
+              "Leadership",
+              183
+            ],
+            [
+              "Teaching",
+              123
+            ],
+            [
+              "Customer service",
+              113
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "k": 16,
+      "silhouette": 0.2030443400144577,
+      "stability": 0.701437010457498,
+      "category_ari": 0.24145589289513117,
+      "groups": [
+        {
+          "n": 146,
+          "skills": [
+            [
+              "Business development",
+              142
+            ],
+            [
+              "Sales",
+              133
+            ],
+            [
+              "Marketing",
+              124
+            ],
+            [
+              "Training",
+              107
+            ],
+            [
+              "Leadership",
+              85
+            ]
+          ]
+        },
+        {
+          "n": 220,
+          "skills": [
+            [
+              "Marketing",
+              201
+            ],
+            [
+              "Sales",
+              156
+            ],
+            [
+              "Social media",
+              150
+            ],
+            [
+              "Communication",
+              139
+            ],
+            [
+              "Advertising",
+              127
+            ]
+          ]
+        },
+        {
+          "n": 165,
+          "skills": [
+            [
+              "Engineering",
+              165
+            ],
+            [
+              "Design",
+              129
+            ],
+            [
+              "Training",
+              113
+            ],
+            [
+              "Testing",
+              80
+            ],
+            [
+              "Communication",
+              73
+            ]
+          ]
+        },
+        {
+          "n": 126,
+          "skills": [
+            [
+              "Leadership",
+              113
+            ],
+            [
+              "Training",
+              108
+            ],
+            [
+              "Communication",
+              85
+            ],
+            [
+              "Sales",
+              43
+            ],
+            [
+              "Customer service",
+              40
+            ]
+          ]
+        },
+        {
+          "n": 174,
+          "skills": [
+            [
+              "Sales",
+              174
+            ],
+            [
+              "Customer service",
+              118
+            ],
+            [
+              "Training",
+              101
+            ],
+            [
+              "Communication",
+              99
+            ],
+            [
+              "Marketing",
+              79
+            ]
+          ]
+        },
+        {
+          "n": 182,
+          "skills": [
+            [
+              "Training",
+              130
+            ],
+            [
+              "Design",
+              96
+            ],
+            [
+              "Troubleshooting",
+              95
+            ],
+            [
+              "Documentation",
+              92
+            ],
+            [
+              "Testing",
+              86
+            ]
+          ]
+        },
+        {
+          "n": 54,
+          "skills": [
+            [
+              "Nursing",
+              50
+            ],
+            [
+              "Training",
+              47
+            ],
+            [
+              "Communication",
+              34
+            ],
+            [
+              "Patient care",
+              34
+            ],
+            [
+              "Documentation",
+              23
+            ]
+          ]
+        },
+        {
+          "n": 229,
+          "skills": [
+            [
+              "Training",
+              200
+            ],
+            [
+              "Sales",
+              174
+            ],
+            [
+              "Customer service",
+              158
+            ],
+            [
+              "Leadership",
+              149
+            ],
+            [
+              "Communication",
+              136
+            ]
+          ]
+        },
+        {
+          "n": 87,
+          "skills": [
+            [
+              "Design",
+              85
+            ],
+            [
+              "Photoshop",
+              49
+            ],
+            [
+              "Illustrator",
+              43
+            ],
+            [
+              "Excel",
+              34
+            ],
+            [
+              "Microsoft Office",
+              34
+            ]
+          ]
+        },
+        {
+          "n": 163,
+          "skills": [
+            [
+              "Training",
+              159
+            ],
+            [
+              "Communication",
+              75
+            ],
+            [
+              "Sales",
+              60
+            ],
+            [
+              "Leadership",
+              57
+            ],
+            [
+              "Customer service",
+              48
+            ]
+          ]
+        },
+        {
+          "n": 133,
+          "skills": [
+            [
+              "Human resources",
+              133
+            ],
+            [
+              "Training",
+              124
+            ],
+            [
+              "Recruiting",
+              99
+            ],
+            [
+              "Payroll",
+              85
+            ],
+            [
+              "Excel",
+              72
+            ]
+          ]
+        },
+        {
+          "n": 189,
+          "skills": [
+            [
+              "Customer service",
+              189
+            ],
+            [
+              "Sales",
+              124
+            ],
+            [
+              "Training",
+              123
+            ],
+            [
+              "Communication",
+              111
+            ],
+            [
+              "Excel",
+              90
+            ]
+          ]
+        },
+        {
+          "n": 226,
+          "skills": [
+            [
+              "Accounting",
+              216
+            ],
+            [
+              "Reporting",
+              164
+            ],
+            [
+              "Auditing",
+              141
+            ],
+            [
+              "Excel",
+              139
+            ],
+            [
+              "Sales",
+              132
+            ]
+          ]
+        },
+        {
+          "n": 102,
+          "skills": [
+            [
+              "Teaching",
+              92
+            ],
+            [
+              "Training",
+              66
+            ],
+            [
+              "Communication",
+              65
+            ],
+            [
+              "Classroom management",
+              42
+            ],
+            [
+              "Leadership",
+              39
+            ]
+          ]
+        },
+        {
+          "n": 171,
+          "skills": [
+            [
+              "Excel",
+              147
+            ],
+            [
+              "Training",
+              123
+            ],
+            [
+              "Microsoft Office",
+              116
+            ],
+            [
+              "PowerPoint",
+              96
+            ],
+            [
+              "Sales",
+              96
+            ]
+          ]
+        },
+        {
+          "n": 109,
+          "skills": [
+            [
+              "Construction",
+              109
+            ],
+            [
+              "Training",
+              62
+            ],
+            [
+              "Communication",
+              61
+            ],
+            [
+              "Design",
+              58
+            ],
+            [
+              "Engineering",
+              56
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "k": 24,
+      "silhouette": 0.1751248687505722,
+      "stability": 0.6206463943574879,
+      "category_ari": 0.2412129935011938,
+      "groups": [
+        {
+          "n": 99,
+          "skills": [
+            [
+              "Construction",
+              99
+            ],
+            [
+              "Communication",
+              58
+            ],
+            [
+              "Training",
+              53
+            ],
+            [
+              "Design",
+              50
+            ],
+            [
+              "Engineering",
+              48
+            ]
+          ]
+        },
+        {
+          "n": 125,
+          "skills": [
+            [
+              "Business development",
+              125
+            ],
+            [
+              "Sales",
+              114
+            ],
+            [
+              "Marketing",
+              103
+            ],
+            [
+              "Training",
+              95
+            ],
+            [
+              "Leadership",
+              74
+            ]
+          ]
+        },
+        {
+          "n": 84,
+          "skills": [
+            [
+              "Customer service",
+              84
+            ],
+            [
+              "Communication",
+              47
+            ],
+            [
+              "Sales",
+              46
+            ],
+            [
+              "Training",
+              44
+            ],
+            [
+              "Excel",
+              32
+            ]
+          ]
+        },
+        {
+          "n": 54,
+          "skills": [
+            [
+              "Nursing",
+              52
+            ],
+            [
+              "Training",
+              47
+            ],
+            [
+              "Patient care",
+              33
+            ],
+            [
+              "Communication",
+              32
+            ],
+            [
+              "Documentation",
+              24
+            ]
+          ]
+        },
+        {
+          "n": 92,
+          "skills": [
+            [
+              "Leadership",
+              90
+            ],
+            [
+              "Training",
+              84
+            ],
+            [
+              "Communication",
+              59
+            ],
+            [
+              "Customer service",
+              31
+            ],
+            [
+              "Sales",
+              29
+            ]
+          ]
+        },
+        {
+          "n": 105,
+          "skills": [
+            [
+              "Training",
+              81
+            ],
+            [
+              "Project management",
+              75
+            ],
+            [
+              "Leadership",
+              70
+            ],
+            [
+              "Communication",
+              54
+            ],
+            [
+              "Sales",
+              51
+            ]
+          ]
+        },
+        {
+          "n": 51,
+          "skills": [
+            [
+              "Banking",
+              50
+            ],
+            [
+              "Sales",
+              35
+            ],
+            [
+              "Training",
+              35
+            ],
+            [
+              "Leadership",
+              31
+            ],
+            [
+              "Customer service",
+              26
+            ]
+          ]
+        },
+        {
+          "n": 95,
+          "skills": [
+            [
+              "Teaching",
+              88
+            ],
+            [
+              "Training",
+              61
+            ],
+            [
+              "Communication",
+              60
+            ],
+            [
+              "Classroom management",
+              40
+            ],
+            [
+              "Leadership",
+              35
+            ]
+          ]
+        },
+        {
+          "n": 80,
+          "skills": [
+            [
+              "Excel",
+              70
+            ],
+            [
+              "Training",
+              56
+            ],
+            [
+              "Microsoft Office",
+              50
+            ],
+            [
+              "PowerPoint",
+              47
+            ],
+            [
+              "Communication",
+              31
+            ]
+          ]
+        },
+        {
+          "n": 107,
+          "skills": [
+            [
+              "Accounting",
+              105
+            ],
+            [
+              "Auditing",
+              73
+            ],
+            [
+              "Excel",
+              67
+            ],
+            [
+              "Reporting",
+              67
+            ],
+            [
+              "Payroll",
+              60
+            ]
+          ]
+        },
+        {
+          "n": 152,
+          "skills": [
+            [
+              "Marketing",
+              149
+            ],
+            [
+              "Sales",
+              129
+            ],
+            [
+              "Advertising",
+              101
+            ],
+            [
+              "Communication",
+              91
+            ],
+            [
+              "Social media",
+              83
+            ]
+          ]
+        },
+        {
+          "n": 79,
+          "skills": [
+            [
+              "SQL",
+              66
+            ],
+            [
+              "Design",
+              60
+            ],
+            [
+              "Training",
+              52
+            ],
+            [
+              "Testing",
+              47
+            ],
+            [
+              "HTML",
+              42
+            ]
+          ]
+        },
+        {
+          "n": 146,
+          "skills": [
+            [
+              "Accounting",
+              139
+            ],
+            [
+              "Reporting",
+              115
+            ],
+            [
+              "Sales",
+              104
+            ],
+            [
+              "Excel",
+              91
+            ],
+            [
+              "Training",
+              89
+            ]
+          ]
+        },
+        {
+          "n": 87,
+          "skills": [
+            [
+              "Training",
+              64
+            ],
+            [
+              "Troubleshooting",
+              56
+            ],
+            [
+              "Communication",
+              46
+            ],
+            [
+              "Documentation",
+              43
+            ],
+            [
+              "Design",
+              38
+            ]
+          ]
+        },
+        {
+          "n": 94,
+          "skills": [
+            [
+              "Public relations",
+              78
+            ],
+            [
+              "Social media",
+              73
+            ],
+            [
+              "Marketing",
+              72
+            ],
+            [
+              "Communication",
+              66
+            ],
+            [
+              "Writing",
+              55
+            ]
+          ]
+        },
+        {
+          "n": 136,
+          "skills": [
+            [
+              "Customer service",
+              136
+            ],
+            [
+              "Training",
+              108
+            ],
+            [
+              "Sales",
+              104
+            ],
+            [
+              "Communication",
+              81
+            ],
+            [
+              "Excel",
+              72
+            ]
+          ]
+        },
+        {
+          "n": 66,
+          "skills": [
+            [
+              "Engineering",
+              66
+            ],
+            [
+              "Design",
+              56
+            ],
+            [
+              "Training",
+              42
+            ],
+            [
+              "Testing",
+              29
+            ],
+            [
+              "Manufacturing",
+              27
+            ]
+          ]
+        },
+        {
+          "n": 80,
+          "skills": [
+            [
+              "Design",
+              78
+            ],
+            [
+              "Photoshop",
+              48
+            ],
+            [
+              "Illustrator",
+              42
+            ],
+            [
+              "Excel",
+              31
+            ],
+            [
+              "Microsoft Office",
+              31
+            ]
+          ]
+        },
+        {
+          "n": 135,
+          "skills": [
+            [
+              "Human resources",
+              135
+            ],
+            [
+              "Training",
+              124
+            ],
+            [
+              "Recruiting",
+              101
+            ],
+            [
+              "Payroll",
+              86
+            ],
+            [
+              "Excel",
+              73
+            ]
+          ]
+        },
+        {
+          "n": 167,
+          "skills": [
+            [
+              "Training",
+              148
+            ],
+            [
+              "Sales",
+              124
+            ],
+            [
+              "Customer service",
+              107
+            ],
+            [
+              "Marketing",
+              104
+            ],
+            [
+              "Communication",
+              101
+            ]
+          ]
+        },
+        {
+          "n": 105,
+          "skills": [
+            [
+              "Engineering",
+              105
+            ],
+            [
+              "Training",
+              76
+            ],
+            [
+              "Design",
+              74
+            ],
+            [
+              "Communication",
+              56
+            ],
+            [
+              "Testing",
+              54
+            ]
+          ]
+        },
+        {
+          "n": 46,
+          "skills": [
+            [
+              "Training",
+              37
+            ],
+            [
+              "Food preparation",
+              33
+            ],
+            [
+              "Sales",
+              28
+            ],
+            [
+              "Customer service",
+              26
+            ],
+            [
+              "Hospitality",
+              24
+            ]
+          ]
+        },
+        {
+          "n": 130,
+          "skills": [
+            [
+              "Training",
+              129
+            ],
+            [
+              "Communication",
+              59
+            ],
+            [
+              "Sales",
+              55
+            ],
+            [
+              "Leadership",
+              53
+            ],
+            [
+              "Customer service",
+              40
+            ]
+          ]
+        },
+        {
+          "n": 161,
+          "skills": [
+            [
+              "Sales",
+              161
+            ],
+            [
+              "Customer service",
+              113
+            ],
+            [
+              "Training",
+              101
+            ],
+            [
+              "Communication",
+              95
+            ],
+            [
+              "Marketing",
+              70
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

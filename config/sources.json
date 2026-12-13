@@ -1,0 +1,9 @@
+[
+{"id":"kaggle_resume","kind":"kaggle","ref":"snehaanbhawal/resume-dataset","license":"verify before reuse"},
+{"id":"updated_resume","kind":"kaggle","ref":"gauravduttakiit/resume-dataset","license":"verify before reuse"},
+{"id":"career_corpus","kind":"manual","ref":"https://data.mendeley.com/datasets/wzzwn37gmd/1","license":"CC BY 4.0; overlaps Kaggle resumes"},
+{"id":"resume_fit","kind":"hf","ref":"batuhanmtl/job_resume_fit","files":["job_resume_fit.csv"],"license":"other; derived scores, overlaps Kaggle"},
+{"id":"resume_matching","kind":"hf","ref":"nonameee12233/job-resume-matching","files":["cv.csv","job.csv","matches.csv"],"license":"MIT metadata; provenance needs review; scores not outcomes"},
+{"id":"linkedin_jobs","kind":"kaggle","ref":"arshkon/linkedin-job-postings","license":"verify before reuse; historical"},
+{"id":"naukri_jobs","kind":"kaggle","ref":"PromptCloudHQ/jobs-on-naukricom","license":"verify before reuse; historical"}
+]

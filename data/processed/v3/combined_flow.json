@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "input": 148333,
+    "no_features": 4773,
+    "short_or_missing": 72,
+    "retained": 123481,
+    "near": 7445,
+    "exact": 12562
+  },
+  "across_sources": 0,
+  "sha256": "cc5ce12ad9bf8de03baca50222fc00da2215167893dce4a000e66e74ecbde1f0"
+}

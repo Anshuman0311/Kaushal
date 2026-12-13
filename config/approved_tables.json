@@ -1,0 +1,29 @@
+[
+  {
+    "source": "kaggle_resume",
+    "kind": "resume",
+    "file": "data/raw/kaggle_resume/Resume/Resume.csv",
+    "key": "ID",
+    "text": "Resume_str",
+    "title": "Category",
+    "sha256": "816a7cd985a9a41e3ce8d1e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d"
+  },
+  {
+    "source": "linkedin_jobs",
+    "kind": "job",
+    "file": "data/raw/linkedin_jobs/postings.csv",
+    "key": "job_id",
+    "text": "description",
+    "title": "title",
+    "sha256": "de33f27c8d1b226014e0cede003404e9b0acb66db718671fda9b3e3538eca6ea"
+  },
+  {
+    "source": "naukri_jobs",
+    "kind": "job",
+    "file": "data/raw/naukri_jobs/naukri_com-job_sample.csv",
+    "key": "uniq_id",
+    "text": "jobdescription",
+    "title": "jobtitle",
+    "sha256": "7905c68c43f0cbf95048b27468e5f1bf5a02a984c26e5a758748f09f7ab96c27"
+  }
+]

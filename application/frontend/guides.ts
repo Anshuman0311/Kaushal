@@ -1,0 +1,40 @@
+import type {national} from './national'
+import {market} from './market'
+
+// Closest occupational comparison, role summary, study topic and practical assignment.
+export const guides:Record<string,[keyof typeof market.wages,string,string,string,keyof typeof national.india]>={
+'Accountant':['132011','Reconcile accounts and prepare financial statements','financial reporting','Reconcile a sample ledger and explain discrepancies in a month-end report','241'],
+'Administrative Assistant':['436014','Manage schedules, correspondence and records','office administration','Prepare a meeting pack and track action owners and deadlines','334'],
+'Business Analyst':['131111','Translate business problems into process and system requirements','process modelling','Map a workflow and validate acceptance criteria with a stakeholder','242'],
+'Business Development':['413091','Identify prospective customers and develop partnerships','market segmentation','Build a prospect shortlist and justify your outreach priorities','243'],
+'Civil Engineer':['172051','Plan infrastructure and review construction specifications','structural analysis','Prepare a quantity estimate from sample drawings and check assumptions','214'],
+'Content Writer':['273043','Research topics and write for a specific audience','editing and audience research','Publish a sourced article with before and after edits','264'],
+'Customer Support':['434051','Resolve customer issues and document recurring problems','service communication','Write a troubleshooting guide and test it against sample tickets','422'],
+'Data Analyst':['152031','Turn data into metrics and explain what drives changes','applied statistics','Clean sales data and build a dashboard that explains a revenue change','251'],
+'Data Engineer':['151243','Build reliable pipelines for collecting and serving data','database systems','Load a public dataset incrementally and test for missing and duplicate records','252'],
+'Data Entry Operator':['439021','Enter and verify records across systems','spreadsheet validation','Audit a sample register and measure the error rate after correction','413'],
+'Data Scientist':['152051','Test hypotheses and evaluate predictive models','probability and model evaluation','Compare a predictive model with a baseline on held-out data','251'],
+'Digital Marketing':['131161','Manage online campaigns and measure conversions','marketing analytics','Audit a sample conversion funnel and design an A/B test','243'],
+'Electrical Engineer':['172071','Design and evaluate electrical systems','circuit theory','Simulate a low-voltage circuit and compare results with calculations','215'],
+'Financial Analyst':['132051','Evaluate business performance and model financial scenarios','corporate finance','Use public statements to model three revenue scenarios','241'],
+'Graphic Designer':['271024','Develop visual identities and communication assets','typography and composition','Build a brand kit and explain layout decisions across two formats','216'],
+'HR Coordinator':['131071','Coordinate employee records and onboarding','human resource management','Design a sample onboarding workflow and audit missing steps','242'],
+'IT Support':['151232','Diagnose user issues and maintain workplace technology','operating systems','Document resolution steps for five simulated support tickets','351'],
+'Logistics Coordinator':['131081','Coordinate shipments, inventory and delivery schedules','supply chain management','Analyse delivery delays and propose a revised dispatch schedule','432'],
+'Marketing Coordinator':['131161','Schedule campaigns and track audience response','campaign planning','Create a launch calendar with a budget and measurable goals','243'],
+'Mechanical Engineer':['172141','Design and test mechanical components','mechanics and CAD','Model a bracket and document tolerance checks','214'],
+'Network Engineer':['151244','Plan and maintain reliable network connectivity','network fundamentals','Diagram a lab network and document connectivity tests','252'],
+'Operations Analyst':['152031','Identify bottlenecks and improve resource allocation','operations research','Model a service queue and compare staffing scenarios','242'],
+'Pharmacy Technician':['292052','Support pharmacists with dispensing processes and inventory','pharmacy practice','Document a supervised stock audit using anonymized counts','321'],
+'Project Coordinator':['131082','Track milestones, risks and dependencies','project management','Build a project schedule and show how a delay affects completion','334'],
+'QA Engineer':['151253','Test software behaviour and document defects','software testing','Write regression tests for a demo application and report coverage','251'],
+'Quality Engineer':['172112','Monitor process quality and investigate defects','statistical process control','Build a control chart and investigate one outlier','214'],
+'Recruiter':['131071','Source candidates and coordinate structured interviews','talent acquisition','Create a job brief and test a rubric on fictional profiles','242'],
+'Registered Nurse':['291141','Coordinate patient care and document clinical observations','accredited nursing practice','Describe a supervised placement and a de-identified handover exercise','222'],
+'Research Assistant':['194061','Collect evidence and support reproducible studies','research methods','Replicate a published chart and document limitations','263'],
+'Sales Representative':['413091','Qualify prospects and present suitable products','consultative selling','Prepare a mock discovery call and follow-up proposal','332'],
+'Security Analyst':['151212','Review security alerts and coordinate incident response','information assurance','Summarize a synthetic alert log and document escalation decisions','252'],
+'Software Developer':['151252','Design, implement and maintain software','algorithms and testing','Ship a small API with automated tests and setup instructions','251'],
+'Teacher':['252021','Plan lessons and assess learning progress','pedagogy and assessment','Design a lesson and use an exit quiz to assess understanding','234'],
+'Web Developer':['151254','Build and maintain accessible web applications','web accessibility','Deploy a responsive site and document keyboard and mobile tests','251']
+}
